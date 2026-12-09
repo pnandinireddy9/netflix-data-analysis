@@ -2,10 +2,10 @@
 
 Data analysis internship project using the Netflix Movies and TV Shows dataset.
 
-**Author:** [Your name]
+**Author:** Nandini Reddy Police
 **Tools:** Google Sheets, Microsoft Word
 **Dataset:** [Netflix Movies and TV Shows (Kaggle)](https://www.kaggle.com/datasets/shivamb/netflix-shows) – 8,807 titles, 12 columns
-**Google Sheet:** [PASTE YOUR SHEET LINK HERE]
+**Google Sheet:**(https://docs.google.com/spreadsheets/d/1YHnFZSiPmj8G1MvqzHUfa5J_wEcF0CA14CBDphF4apw/edit?usp=sharing)
 
 ## Project progress
 - [x] **Week 1 – Find and Clean the Data** (see `week1/` folder)
