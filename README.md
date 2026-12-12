@@ -9,7 +9,7 @@ Data analysis internship project using the Netflix Movies and TV Shows dataset.
 
 ## Project progress
 - [x] **Week 1 – Find and Clean the Data** (see `week1/` folder)
-- [ ] Week 2 – Analyse with Formulas
+- - [x] **Week 2 – Analyse with Formulas** (see `week2/` folder)
 - [ ] Week 3 – Visualise the Data
 - [ ] Week 4 – Insights Report
 
